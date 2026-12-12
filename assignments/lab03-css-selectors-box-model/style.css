@@ -1,5 +1,4 @@
-
-/* author: your-github-username */
+/* author: YOUR_GITHUB_USERNAME */
 
 /* Universal Selector */
 * {
@@ -13,7 +12,7 @@ body {
     background-color: rgb(245, 245, 245);
 }
 
-/* Main Heading */
+/* Heading Styling */
 h1 {
     color: tomato;
     text-align: center;
@@ -31,15 +30,15 @@ h1 {
     padding: 20px;
     border: 2px solid #1a5276;
     margin: 20px auto;
-    background-color: rgb(255, 255, 255);
+    background-color: white;
 }
 
-/* Note Paragraph Styling */
+/* Note Styling */
 .note {
-    color: #1a5276;
+    color: blue;
 }
 
-/* ID Selector: Higher Specificity */
+/* ID Selector */
 #special {
-    color: crimson;
+    color: red;
 }

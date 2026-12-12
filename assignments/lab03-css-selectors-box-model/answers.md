@@ -13,7 +13,7 @@ A box has `width: 300px; padding: 20px; border: 5px solid; margin: 10px;`
 ## Explain it
 
 Write at least 2 full sentences under each "Your answer:" line, in your own
-words. Don't delete or change the question lines.
+words. Don't delete or change the question lines....
 
 ## Q1. In your page, `.note` and `#special` both set a colour for the second paragraph. Which colour does it show, and why?
 

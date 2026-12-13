@@ -5,7 +5,7 @@
 Write ONE word or number after each colon. Don't change anything else on the line.
 
 - W1 In `http://localhost:3000/menu`, which part is the port (a number):3000
-- W2 Which status code means "OK" (a number):300
+- W2 Which status code means "OK" (a number):200
 - W3 Which status code does your server send for `/abc` (a number):404
 - W4 Which folder holds the downloaded packages and never goes to GitHub (one word):node_modules
 

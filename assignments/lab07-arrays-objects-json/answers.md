@@ -6,7 +6,7 @@ Write ONE word or number after each colon. Don't change anything else on the lin
 
 Use this array for W1–W3: `const a = [4, 8, 15, 16];`
 
-- W1 What is `a[2]`:25
+- W1 What is `a[2]`:15
 - W2 What is the index of the LAST item in `a`:3
 - W3 After `a.push(23);` what is `a.length`:5
 
